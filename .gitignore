@@ -1,0 +1,41 @@
+# Scandiweb Test Module Project
+
+# Ignore the entire Magento installation (optional - uncomment if you only want to track the custom module)
+# magento-test/
+
+# Keep only the custom module code
+# !magento-test/app/code/Scandiweb/
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+
+# Archive files
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# Environment files
+.env
+.env.local

@@ -1,0 +1,285 @@
+# Magento 2 .gitignore
+
+# Ignore generated files and directories
+/generated/*
+!/generated/code/.htaccess
+
+# Ignore cache and temporary files
+/var/cache/*
+/var/page_cache/*
+/var/session/*
+/var/tmp/*
+/var/log/*
+/var/report/*
+/var/backups/*
+/var/composer_home/*
+/var/import_history/*
+/var/importexport/*
+/var/profile/*
+/var/resource_config.json
+/var/view_preprocessed/*
+
+# Keep important var files
+!/var/.htaccess
+!/var/log/.htaccess
+
+# Ignore media files (except placeholder)
+/pub/media/*
+!/pub/media/.htaccess
+!/pub/media/catalog/.htaccess
+!/pub/media/customer/.htaccess
+!/pub/media/downloadable/.htaccess
+!/pub/media/import/.htaccess
+!/pub/media/theme/.htaccess
+!/pub/media/theme_customization/.htaccess
+!/pub/media/wysiwyg/.htaccess
+
+# Ignore static files (generated)
+/pub/static/*
+!/pub/static/.htaccess
+
+# Environment and configuration files
+/app/etc/env.php
+/app/etc/config.php.bak
+/app/etc/di.xml.bak
+
+# Composer files
+/vendor/*
+/composer.lock
+
+# Node.js files
+/node_modules/*
+npm-debug.log*
+
+# Authentication files
+/auth.json
+/.composer/auth.json
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+*.tmp
+
+# Log files
+*.log
+*.log.*
+
+# Test and development files
+/dev/tests/*/tmp/*
+/dev/tests/*/var/*
+/dev/tests/*/generated/*
+/dev/tests/*/phpunit.xml
+/dev/tests/integration/etc/config-global.php
+/dev/tests/integration/tmp/*
+/dev/tests/integration/var/*
+/dev/tests/static/var/*
+/dev/tests/static/tmp/*
+/dev/tests/unit/tmp/*
+
+# Magento specific
+/setup/pub/magento/setup/*
+/update/*
+
+# Build and deployment files
+/build/*
+/dist/*
+/.grunt/*
+/Gruntfile.js
+/grunt-config.json
+
+# SSL certificates
+*.pem
+*.key
+*.crt
+*.csr
+
+# Database dumps
+*.sql
+*.sql.gz
+
+# Archive files
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# Temporary files
+.tmp/
+temp/
+tmp/
+
+# Coverage reports
+/coverage/*
+/clover.xml
+
+# PhpStorm
+/.idea/*
+
+# VS Code
+/.vscode/*
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# Custom modules development (optional - uncomment if you want to exclude custom modules)
+# /app/code/*/*
+# !/app/code/Scandiweb/*
+
+# Sample data
+/var/import/*
+
+# Magento DevBox
+/.devbox/*
+
+# Magento Cloud
+/.magento/*
+/.magento.app.yaml
+/.magento.env.yaml
+/magento-vars.php
+
+# Docker
+/docker-compose.yml
+/docker-compose.override.yml
+/.docker/*
+
+# Vagrant
+/.vagrant/*
+/Vagrantfile
+
+# Local environment files
+/.env
+/.env.local
+/.env.*.local
+
+# Package managers
+/bower_components/*
+/jspm_packages/*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage
+
+# nyc test coverage
+.nyc_output
+
+# Grunt intermediate storage
+.grunt
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
+
+# Magento 2 specific ignore patterns
+/setup/src/Magento/Setup/Test/Unit/Module/Di/_files/app/code/Magento/SomeModule/etc/source/PhpExt.php
+
+# Ignore patches directory if using composer patches
+/patches/*
+
+# Ignore local PHP configuration
+/php.ini
+
+# Ignore Xdebug profiler output
+/cachegrind.out.*
+/xdebug_profile_*
+
+# Ignore PHPUnit result cache
+/.phpunit.result.cache
+
+# Ignore Behat and other testing frameworks
+/behat.yml
+/phpspec.yml
+
+# Ignore local configuration overrides
+/local.xml
+/local.xml.additional
+
+# Ignore maintenance flag
+/.maintenance.flag
+
+# Ignore Magento Connect package files
+*.tgz
+*.tar.gz
+/connect20/
+
+# Ignore translation files that are auto-generated
+/app/i18n/*/
+
+# Ignore reports
+/var/report/
+
+# Ignore profiler
+/var/profiler/
+
+# Ignore session files
+/var/session/
+
+# Ignore import/export files
+/var/export/
+/var/import/
+
+# Ignore Magento sample data
+/pub/media/catalog/product/cache/
+/pub/media/catalog/product/placeholder/
+
+# Keep important .htaccess files
+!.htaccess
+!/pub/.htaccess
+!/pub/media/.htaccess
+!/pub/static/.htaccess
+
+# Custom additions for this project
+# Add any project-specific ignores below this line

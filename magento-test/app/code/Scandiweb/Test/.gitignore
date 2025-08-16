@@ -1,0 +1,21 @@
+# Scandiweb Test Module .gitignore
+
+# Keep all source files
+!*.php
+!*.xml
+!*.md
+!*.json
+
+# Ignore any temporary or generated files specific to this module
+*.tmp
+*.bak
+*.backup
+*.log
+
+# IDE specific files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
